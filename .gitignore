@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+mlruns/
+monitoring/*.html
+.pytest_cache/
+logs/
+# ML artifacts
+*.pkl
+mlflow.db
+
+# Data files
+data/

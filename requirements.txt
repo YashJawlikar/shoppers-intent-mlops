@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+sqlalchemy
+pymysql
+psycopg2-binary
+python-dotenv
+mlflow
+evidently
+jinja2
+python-multipart
+pytest
+requests
