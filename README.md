@@ -50,7 +50,7 @@ The project follows industry-standard MLOps practices by automating the complete
 | API Documentation | Swagger UI |
 | Containerization | Docker |
 | Deployment | Render |
-| Version Control | Git & GitHub |
+| Version Control |  Git & GitHub |
 
 ---
 
