@@ -6,7 +6,7 @@ An end-to-end MLOps project that predicts whether an online shopper will purchas
 
 # 📌 Project Overview
 
-The objective of this project is to build a production-ready Machine Learning system that predicts customer purchase intent using the Online Shoppers Purchasing Intention dataset.
+The objective of this project is to build a production-ready Machine Learning system that predicts customer purchase intent using the Online Shoppers Purchasing Intention dataset .
 
 The project follows industry-standard MLOps practices by automating the complete ML workflow from data ingestion to deployment and monitoring.
 
